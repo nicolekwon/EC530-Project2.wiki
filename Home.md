@@ -1,1 +1,1 @@
-Welcome to the EC530-Project2 wiki, which documents the different APIs created for this project!
+Welcome to the EC530-Project2 wiki!
